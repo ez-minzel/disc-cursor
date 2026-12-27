@@ -41,7 +41,7 @@ A minimalist, high-contrast Windows cursor scheme featuring disc geometry, stati
 
 ### Option 1: Download from Latest Release (Recommended)
 
-1. Download **Source code (zip)** from **[Releases](https://github.com/minzelli/disc-cursor/releases/latest)**.
+1. Download **Source code (zip)** from **[Releases](https://github.com/ez-minzel/disc-cursor/releases/latest)**.
 2. Extract the archive.
 3. Open PowerShell inside the extracted folder and run:
 
@@ -56,7 +56,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 Clone the repository and run the installer:
 
 ```powershell
-git clone https://github.com/minzelli/disc-cursor.git
+git clone https://github.com/ez-minzel/disc-cursor.git
 cd disc-cursor
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
